@@ -1,0 +1,9 @@
+user_id,name,email,age,city,signup_date
+user_001,John Doe,john.doe@email.com,28,New York,2023-06-15
+user_002,Jane Smith,jane.smith@email.com,35,San Francisco,2023-07-20
+user_003,Bob Johnson,bob.johnson@email.com,42,Los Angeles,2023-05-10
+user_004,Alice Williams,alice.williams@email.com,29,Chicago,2023-08-05
+user_005,Charlie Brown,charlie.brown@email.com,31,Boston,2023-09-12
+user_006,Diana Prince,diana.prince@email.com,27,Seattle,2023-10-18
+
+

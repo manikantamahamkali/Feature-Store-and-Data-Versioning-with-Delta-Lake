@@ -1,0 +1,22 @@
+product_id,product_name,category,price,stock
+prod_001,Wireless Mouse,electronics,29.99,150
+prod_002,Coffee Beans,food,15.50,200
+prod_003,Cotton T-Shirt,clothing,45.00,100
+prod_004,Bluetooth Speaker,electronics,120.00,75
+prod_005,Python Guide Book,books,8.99,300
+prod_006,Smartphone,electronics,199.99,50
+prod_007,Organic Salad,food,12.50,180
+prod_008,Denim Jeans,clothing,75.00,80
+prod_009,Gaming Laptop,electronics,350.00,25
+prod_010,Data Science Book,books,22.99,250
+prod_011,Avocado,food,18.75,120
+prod_012,Winter Jacket,clothing,95.50,60
+prod_013,Tablet,electronics,250.00,40
+prod_014,Summer Dress,clothing,55.00,90
+prod_015,Smart Watch,electronics,180.00,65
+prod_016,Novel,books,9.99,400
+prod_017,Fresh Bread,food,35.50,140
+prod_018,4K Monitor,electronics,420.00,30
+prod_019,Cookbook,books,28.99,200
+
+
